@@ -14,11 +14,11 @@
 
 | Section | Description | Repository Reference |
 | :--- | :--- | :--- |
-| **🚀 Getting Started** | Environment setup, dependencies, and 3-step quickstart. | **[00-Quickstart.md](docs/00-Quickstart.md)** & **[01-Requirements.md](docs/01-Requirements.md)** |
-| **🌐 C2 Architecture** | Choosing between Direct IPv6 (P2P) and Render Cloud Relay. | **[03-C2 Deployment.md](docs/03-C2_Deployment.md)**  & **[08-Architecture.md](docs/08-Architecture.md)** |
-| **📦 Payload Builder** | Generating signed APKs, decoy personas, and delivery vectors. | **[02-Building Payloads.md](docs/02-Building_Payloads.md)** |
-| **🎭 Stealth & Recovery** | Masquerade decoys, anti-removal shields, and emergency backdoors. | **[06-Stealth and Persistence.md](docs/06-Stealth_and_Persistence.md)** |
-| **🖥️ Dashboard & API** | Guide to the 13 C2 control tabs, Termux bridge, and HTTP endpoints. | **[04-Device HTTP-API.md](docs/04-Device_HTTP-API.md)** & **[05-Dashboard Reference.md](docs/05-Dashboard_Reference.md)** |
+| **🚀 Getting Started** | Environment setup, dependencies, and 3-step quickstart. | **[Quickstart.md](docs/00-Quickstart.md)** & **[Requirements.md](docs/01-Requirements.md)** |
+| **🌐 C2 Architecture** | Choosing between Direct IPv6 (P2P) and Render Cloud Relay. | **[C2 Deployment.md](docs/03-C2_Deployment.md)**  & **[Architecture.md](docs/08-Architecture.md)** |
+| **📦 Payload Builder** | Generating signed APKs, decoy personas, and delivery vectors. | **[Building Payloads.md](docs/02-Building_Payloads.md)** |
+| **🎭 Stealth & Recovery** | Masquerade decoys, anti-removal shields, and emergency backdoors. | **[Stealth and Persistence.md](docs/06-Stealth_and_Persistence.md)** |
+| **🖥️ Dashboard & API** | Guide to the 13 C2 control tabs, Termux bridge, and HTTP endpoints. | **[Device HTTP-API.md](docs/04-Device_HTTP-API.md)** & **[Dashboard Reference.md](docs/05-Dashboard_Reference.md)** |
 
 ---
 
